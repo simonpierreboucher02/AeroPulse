@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00DEFF;stop-opacity:0.2"/>
+      <stop offset="50%" style="stop-color:#00DEFF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0088CC;stop-opacity:0.8"/>
+    </linearGradient>
+    <linearGradient id="planeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A0A0A"/>
+      <stop offset="100%" style="stop-color:#1A1A2E"/>
+    </linearGradient>
+    <linearGradient id="trailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00DEFF;stop-opacity:0"/>
+      <stop offset="40%" style="stop-color:#00DEFF;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#00DEFF;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" style="stop-color:#00DEFF;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#00DEFF;stop-opacity:0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- White background -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- Subtle radial glow behind airplane -->
+  <circle cx="512" cy="440" r="280" fill="url(#glowGrad)"/>
+
+  <!-- Airplane - modern sleek silhouette -->
+  <g transform="translate(512, 420) rotate(-30)" filter="url(#shadow)">
+    <!-- Fuselage -->
+    <path d="M-20,120 C-15,100 -12,60 -10,0 C-8,-60 -6,-120 0,-180 C6,-120 8,-60 10,0 C12,60 15,100 20,120 Z"
+          fill="url(#planeGrad)"/>
+    <!-- Left wing -->
+    <path d="M-10,20 C-30,30 -80,50 -160,70 C-165,71 -168,68 -165,64 C-100,40 -50,25 -10,10 Z"
+          fill="url(#planeGrad)"/>
+    <!-- Right wing -->
+    <path d="M10,20 C30,30 80,50 160,70 C165,71 168,68 165,64 C100,40 50,25 10,10 Z"
+          fill="url(#planeGrad)"/>
+    <!-- Left tail -->
+    <path d="M-8,100 C-20,105 -55,115 -70,120 C-73,121 -74,118 -72,116 C-55,108 -30,100 -8,90 Z"
+          fill="url(#planeGrad)"/>
+    <!-- Right tail -->
+    <path d="M8,100 C20,105 55,115 70,120 C73,121 74,118 72,116 C55,108 30,100 8,90 Z"
+          fill="url(#planeGrad)"/>
+    <!-- Nose highlight -->
+    <path d="M-3,-170 C-1,-178 1,-178 3,-170 C4,-150 4,-130 3,-110 C1,-105 -1,-105 -3,-110 C-4,-130 -4,-150 -3,-170 Z"
+          fill="#333"/>
+    <!-- Cockpit window -->
+    <ellipse cx="0" cy="-145" rx="4" ry="12" fill="#00DEFF" opacity="0.7"/>
+    <!-- Wing accent lines -->
+    <line x1="-20" y1="25" x2="-130" y2="62" stroke="#00DEFF" stroke-width="1" opacity="0.4"/>
+    <line x1="20" y1="25" x2="130" y2="62" stroke="#00DEFF" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Contrail / speed lines behind airplane -->
+  <g opacity="0.3">
+    <line x1="620" y1="500" x2="780" y2="590" stroke="#00DEFF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="630" y1="510" x2="760" y2="585" stroke="#00DEFF" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="625" y1="520" x2="740" y2="590" stroke="#00DEFF" stroke-width="1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pulse / heartbeat line across center-bottom -->
+  <g filter="url(#softGlow)">
+    <polyline
+      points="80,680 200,680 260,680 300,680 340,678 370,680 400,680
+              430,680 450,680 465,680 475,640 485,720 495,610 505,750
+              515,620 525,700 535,660 545,680 560,680
+              580,680 620,680 680,680 750,680 820,680 900,680 950,680"
+      fill="none"
+      stroke="url(#pulseGrad)"
+      stroke-width="4"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+  </g>
+
+  <!-- Small dot pulse indicators -->
+  <circle cx="495" cy="610" r="3" fill="#00DEFF" opacity="0.6"/>
+  <circle cx="505" cy="750" r="3" fill="#00DEFF" opacity="0.6"/>
+
+  <!-- Text: AEROPULSE -->
+  <text x="512" y="810" text-anchor="middle"
+        font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', sans-serif"
+        font-size="68" font-weight="800" letter-spacing="12" fill="#0A0A0A">
+    AERO<tspan fill="#00DEFF">PULSE</tspan>
+  </text>
+
+  <!-- Subtle subtitle -->
+  <text x="512" y="852" text-anchor="middle"
+        font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', sans-serif"
+        font-size="22" font-weight="400" letter-spacing="8" fill="#888888">
+    FLIGHT TRACKER
+  </text>
+
+  <!-- Thin accent line under text -->
+  <line x1="380" y1="870" x2="644" y2="870" stroke="#00DEFF" stroke-width="1.5" opacity="0.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,455 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1652318EDEC808C412EFF47E /* BatteryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 191644FEE52338648BCC5561 /* BatteryManager.swift */; };
+		1E104EAC096E43379C7A184E /* FlightSimulatorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED3EF87BA0139D8C26A370D7 /* FlightSimulatorService.swift */; };
+		2B15A49A77025F13FD376DC3 /* CockpitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149E2B13FA38F19454866A50 /* CockpitView.swift */; };
+		329940056F2A436AB6A0371E /* DouglasPeucker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4E90145E2F42C3806555360 /* DouglasPeucker.swift */; };
+		341DB180B9E558B4AC0C9D82 /* GPSFailureHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5273FEDBDF8AA73DDAEAE1 /* GPSFailureHandler.swift */; };
+		426842F5F4AD202D21AFABCE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6A54778AF71D21ABABCA2FD /* ContentView.swift */; };
+		46A4C78B50FF9E5A64AECA27 /* GaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7D1F87C7D15E221C83D820F /* GaugeView.swift */; };
+		52EA6ECEBA5B996B6FD7F4A7 /* RawSensorSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73976D7EF09D07245B4B936D /* RawSensorSample.swift */; };
+		554C931D4AC8195DE4CDFB8B /* FlightRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357C68B6ADE4729C593629C1 /* FlightRecord.swift */; };
+		677F56901A46BEDCD7514C8C /* FlightListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9006D406D013BDE399E593CF /* FlightListView.swift */; };
+		71146653E99FE25732859203 /* FlightDataPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1AD9374D80F9CA013B95AAF /* FlightDataPipeline.swift */; };
+		77A3072ABFB582DF5705B2B4 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCF8E93D1C2D48D7771E0409 /* LocationService.swift */; };
+		7E7BE4A5193E89107E2D6BFA /* ExponentialSmoother.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2504170F414320F23BF1AE1A /* ExponentialSmoother.swift */; };
+		9F130E01BE500F0B76346BB1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1803AD3919034F96E4E1BF2 /* SettingsView.swift */; };
+		AF23DF9B6901E5A64FB2BA62 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB4D106B4731976BC0707542 /* Assets.xcassets */; };
+		BB70A26621C11A893F9432C6 /* FlightPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D7201F115764B478D2D4A42 /* FlightPhase.swift */; };
+		C325AD7351F8A2E0EB89AE18 /* DerivedMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F18A769655B5E014C7C6DE37 /* DerivedMetrics.swift */; };
+		C3CCDE4FF86A4DBEA1C82E47 /* MetricsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE0940950AB47E15CB23F9C /* MetricsEngine.swift */; };
+		D284FF5BAB30F66AE230DB71 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72F6AF6562518F9D6FE93F35 /* Constants.swift */; };
+		D76BD1FA3626B01E844F3BA0 /* RadarMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69DB4A030286A937A5A593F /* RadarMapView.swift */; };
+		DBC400A69D0DB2505E044567 /* FlightReplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C368913CC1B6FFA22ED0048D /* FlightReplayView.swift */; };
+		E4F2718C3D91935F88BFB38F /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709AC188A763459E38A34FEC /* StorageService.swift */; };
+		EA2B76634C2BAC18DD3F2727 /* FlightPhaseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FC271FC3E80BCD6A8C5B5FF /* FlightPhaseEngine.swift */; };
+		EA4778E31EF334F2C782C83B /* MotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DE2949C74AE244CB8D184D5 /* MotionService.swift */; };
+		ED49317A506BBC330ED05B9B /* FlightDataPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD37C7549FA2E02D91C43AB /* FlightDataPoint.swift */; };
+		FD7572430DA40DC5685A0591 /* AeroPulseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80BBED60AB2FC5144CAAF588 /* AeroPulseApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		149E2B13FA38F19454866A50 /* CockpitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CockpitView.swift; sourceTree = "<group>"; };
+		191644FEE52338648BCC5561 /* BatteryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryManager.swift; sourceTree = "<group>"; };
+		2504170F414320F23BF1AE1A /* ExponentialSmoother.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExponentialSmoother.swift; sourceTree = "<group>"; };
+		357C68B6ADE4729C593629C1 /* FlightRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightRecord.swift; sourceTree = "<group>"; };
+		3DE2949C74AE244CB8D184D5 /* MotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionService.swift; sourceTree = "<group>"; };
+		5309DD4ED787033BC765CAAA /* AeroPulse.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AeroPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D5273FEDBDF8AA73DDAEAE1 /* GPSFailureHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPSFailureHandler.swift; sourceTree = "<group>"; };
+		6D7201F115764B478D2D4A42 /* FlightPhase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightPhase.swift; sourceTree = "<group>"; };
+		709AC188A763459E38A34FEC /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		72F6AF6562518F9D6FE93F35 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		73976D7EF09D07245B4B936D /* RawSensorSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RawSensorSample.swift; sourceTree = "<group>"; };
+		80BBED60AB2FC5144CAAF588 /* AeroPulseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AeroPulseApp.swift; sourceTree = "<group>"; };
+		8BD37C7549FA2E02D91C43AB /* FlightDataPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightDataPoint.swift; sourceTree = "<group>"; };
+		8FC271FC3E80BCD6A8C5B5FF /* FlightPhaseEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightPhaseEngine.swift; sourceTree = "<group>"; };
+		9006D406D013BDE399E593CF /* FlightListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightListView.swift; sourceTree = "<group>"; };
+		9DE0940950AB47E15CB23F9C /* MetricsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricsEngine.swift; sourceTree = "<group>"; };
+		A6A54778AF71D21ABABCA2FD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AB4D106B4731976BC0707542 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C1AD9374D80F9CA013B95AAF /* FlightDataPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightDataPipeline.swift; sourceTree = "<group>"; };
+		C368913CC1B6FFA22ED0048D /* FlightReplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightReplayView.swift; sourceTree = "<group>"; };
+		D69DB4A030286A937A5A593F /* RadarMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarMapView.swift; sourceTree = "<group>"; };
+		DCF8E93D1C2D48D7771E0409 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		E7D1F87C7D15E221C83D820F /* GaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GaugeView.swift; sourceTree = "<group>"; };
+		ED3EF87BA0139D8C26A370D7 /* FlightSimulatorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightSimulatorService.swift; sourceTree = "<group>"; };
+		F1803AD3919034F96E4E1BF2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F18A769655B5E014C7C6DE37 /* DerivedMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DerivedMetrics.swift; sourceTree = "<group>"; };
+		F4E90145E2F42C3806555360 /* DouglasPeucker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DouglasPeucker.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2EC0AE9B70D347E0172EBD24 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				72F6AF6562518F9D6FE93F35 /* Constants.swift */,
+				F4E90145E2F42C3806555360 /* DouglasPeucker.swift */,
+				2504170F414320F23BF1AE1A /* ExponentialSmoother.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		3B45EC1499F0F3BFA7DF9FFF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				80BBED60AB2FC5144CAAF588 /* AeroPulseApp.swift */,
+				A6A54778AF71D21ABABCA2FD /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		61BF76BD83BD47DA0C7997A5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5309DD4ED787033BC765CAAA /* AeroPulse.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7486BE5430C29FD4AD847F85 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E7D1F87C7D15E221C83D820F /* GaugeView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7F3AE1364C9814C013E3B4CB = {
+			isa = PBXGroup;
+			children = (
+				9D2AAD8F3D39592BE387D65D /* AeroPulse */,
+				61BF76BD83BD47DA0C7997A5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		947AF0FB53D69696E818B93A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F18A769655B5E014C7C6DE37 /* DerivedMetrics.swift */,
+				8BD37C7549FA2E02D91C43AB /* FlightDataPoint.swift */,
+				6D7201F115764B478D2D4A42 /* FlightPhase.swift */,
+				357C68B6ADE4729C593629C1 /* FlightRecord.swift */,
+				73976D7EF09D07245B4B936D /* RawSensorSample.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9D2AAD8F3D39592BE387D65D /* AeroPulse */ = {
+			isa = PBXGroup;
+			children = (
+				AB4D106B4731976BC0707542 /* Assets.xcassets */,
+				3B45EC1499F0F3BFA7DF9FFF /* App */,
+				947AF0FB53D69696E818B93A /* Models */,
+				BE38C672CB10B7C290409CA7 /* Services */,
+				2EC0AE9B70D347E0172EBD24 /* Utils */,
+				B8D995AFC6F69969835E618E /* Views */,
+			);
+			path = AeroPulse;
+			sourceTree = "<group>";
+		};
+		B8D995AFC6F69969835E618E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				149E2B13FA38F19454866A50 /* CockpitView.swift */,
+				9006D406D013BDE399E593CF /* FlightListView.swift */,
+				C368913CC1B6FFA22ED0048D /* FlightReplayView.swift */,
+				D69DB4A030286A937A5A593F /* RadarMapView.swift */,
+				F1803AD3919034F96E4E1BF2 /* SettingsView.swift */,
+				7486BE5430C29FD4AD847F85 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BE38C672CB10B7C290409CA7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				191644FEE52338648BCC5561 /* BatteryManager.swift */,
+				C1AD9374D80F9CA013B95AAF /* FlightDataPipeline.swift */,
+				8FC271FC3E80BCD6A8C5B5FF /* FlightPhaseEngine.swift */,
+				ED3EF87BA0139D8C26A370D7 /* FlightSimulatorService.swift */,
+				5D5273FEDBDF8AA73DDAEAE1 /* GPSFailureHandler.swift */,
+				DCF8E93D1C2D48D7771E0409 /* LocationService.swift */,
+				9DE0940950AB47E15CB23F9C /* MetricsEngine.swift */,
+				3DE2949C74AE244CB8D184D5 /* MotionService.swift */,
+				709AC188A763459E38A34FEC /* StorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC5A47A9F555A9171E435B7F /* AeroPulse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 395D68BB057847CAB75642A8 /* Build configuration list for PBXNativeTarget "AeroPulse" */;
+			buildPhases = (
+				FB1CB3736B011073E3CC316A /* Sources */,
+				966993E242844E1F9CEA43F8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AeroPulse;
+			packageProductDependencies = (
+			);
+			productName = AeroPulse;
+			productReference = 5309DD4ED787033BC765CAAA /* AeroPulse.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C624192891A6C5A69611CFA3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = AE5E3DDF8762E33FE553AF02 /* Build configuration list for PBXProject "AeroPulse" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7F3AE1364C9814C013E3B4CB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 61BF76BD83BD47DA0C7997A5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC5A47A9F555A9171E435B7F /* AeroPulse */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		966993E242844E1F9CEA43F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF23DF9B6901E5A64FB2BA62 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FB1CB3736B011073E3CC316A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD7572430DA40DC5685A0591 /* AeroPulseApp.swift in Sources */,
+				1652318EDEC808C412EFF47E /* BatteryManager.swift in Sources */,
+				2B15A49A77025F13FD376DC3 /* CockpitView.swift in Sources */,
+				D284FF5BAB30F66AE230DB71 /* Constants.swift in Sources */,
+				426842F5F4AD202D21AFABCE /* ContentView.swift in Sources */,
+				C325AD7351F8A2E0EB89AE18 /* DerivedMetrics.swift in Sources */,
+				329940056F2A436AB6A0371E /* DouglasPeucker.swift in Sources */,
+				7E7BE4A5193E89107E2D6BFA /* ExponentialSmoother.swift in Sources */,
+				71146653E99FE25732859203 /* FlightDataPipeline.swift in Sources */,
+				ED49317A506BBC330ED05B9B /* FlightDataPoint.swift in Sources */,
+				677F56901A46BEDCD7514C8C /* FlightListView.swift in Sources */,
+				BB70A26621C11A893F9432C6 /* FlightPhase.swift in Sources */,
+				EA2B76634C2BAC18DD3F2727 /* FlightPhaseEngine.swift in Sources */,
+				554C931D4AC8195DE4CDFB8B /* FlightRecord.swift in Sources */,
+				DBC400A69D0DB2505E044567 /* FlightReplayView.swift in Sources */,
+				1E104EAC096E43379C7A184E /* FlightSimulatorService.swift in Sources */,
+				341DB180B9E558B4AC0C9D82 /* GPSFailureHandler.swift in Sources */,
+				46A4C78B50FF9E5A64AECA27 /* GaugeView.swift in Sources */,
+				77A3072ABFB582DF5705B2B4 /* LocationService.swift in Sources */,
+				C3CCDE4FF86A4DBEA1C82E47 /* MetricsEngine.swift in Sources */,
+				EA4778E31EF334F2C782C83B /* MotionService.swift in Sources */,
+				D76BD1FA3626B01E844F3BA0 /* RadarMapView.swift in Sources */,
+				52EA6ECEBA5B996B6FD7F4A7 /* RawSensorSample.swift in Sources */,
+				9F130E01BE500F0B76346BB1 /* SettingsView.swift in Sources */,
+				E4F2718C3D91935F88BFB38F /* StorageService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		31A088B4181BE1885F7AFCFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AeroPulse/App/AeroPulse.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3YM54G49SN;
+				INFOPLIST_FILE = AeroPulse/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aeropulse.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		892C00491F078B557334BC5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A8699A592DC9360F74884C40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AeroPulse/App/AeroPulse.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3YM54G49SN;
+				INFOPLIST_FILE = AeroPulse/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aeropulse.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C062568494DC0D55E45F7044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		395D68BB057847CAB75642A8 /* Build configuration list for PBXNativeTarget "AeroPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31A088B4181BE1885F7AFCFC /* Debug */,
+				A8699A592DC9360F74884C40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE5E3DDF8762E33FE553AF02 /* Build configuration list for PBXProject "AeroPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				892C00491F078B557334BC5B /* Debug */,
+				C062568494DC0D55E45F7044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C624192891A6C5A69611CFA3 /* Project object */;
+}
